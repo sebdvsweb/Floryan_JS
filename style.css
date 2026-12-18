@@ -1,0 +1,160 @@
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+/* NAVIGATION */
+/* Cette classe devra être ajoutée en JS */
+.navbar-ready {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: #1e1b4b;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.logo {
+  font-size: 22px;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, #312e81, #6366f1);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.hero p {
+  line-height: 1.6;
+}
+
+.tagline {
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* SECTION */
+#api-section {
+  max-width: 1150px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-title h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* CONTAINER DES CARDS */
+.cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* CARDS */
+.card {
+  width: 320px;
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  background: #cbd5e1;
+}
+
+.card-content {
+  padding: 22px;
+}
+
+.card-content span {
+  display: inline-block;
+  background: #ede9fe;
+  color: #6d28d9;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #64748b;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.card-content div {
+  font-size: 13px;
+  color: #475569;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+}
+
+/* FOOTER */
+/* Cette classe devra être ajoutée en JS */
+.footer-ready {
+  background: #1e1b4b;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  line-height: 1.8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .navbar-ready {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .card {
+    width: 100%;
+  }
+}
