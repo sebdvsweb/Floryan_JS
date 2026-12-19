@@ -1,0 +1,20 @@
+Carte 1 – Météo
+- Catégorie : ENVIRONNEMENT
+- Titre : OpenWeatherMap
+- Description : OpenWeatherMap permet de consulter les conditions météorologiques et les prévisions partout dans le monde.
+- Information : Exemple : consulter la météo de Paris.
+- Image : https://picsum.photos/id/1015/600/400
+
+Carte 2 – Cartographie
+- Catégorie : GÉOGRAPHIE
+- Titre : OpenStreetMap
+- Description : OpenStreetMap est un projet collaboratif qui permet de consulter et d'utiliser des données cartographiques.
+- Information : Exemple : afficher une carte interactive.
+- Image : https://picsum.photos/id/1011/600/400
+
+Carte 3 – Culture
+- Catégorie : CULTURE
+- Titre : Google Books API
+- Description : Google Books API permet de rechercher des livres et de consulter des informations sur leurs auteurs.
+- Information : Exemple : rechercher un livre par son titre.
+- Image : https://picsum.photos/id/24/600/400
